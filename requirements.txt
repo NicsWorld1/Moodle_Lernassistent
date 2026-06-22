@@ -1,0 +1,11 @@
+# Moodle Lernassistent – Python Backend
+# Installation: pip install -r requirements.txt
+#
+# Tika benötigt Java (JRE 8+):
+#   Windows: https://www.java.com/de/download/
+#   oder:    winget install Microsoft.OpenJDK.21
+
+fastapi>=0.111.0
+uvicorn[standard]>=0.29.0
+python-multipart>=0.0.9
+tika>=2.6.0
